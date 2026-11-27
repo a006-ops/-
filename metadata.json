@@ -1,0 +1,6 @@
+{
+  "name": "마실바 — 홈 바 칵테일 아카이브",
+  "description": "50년 경력 마스터 바텐더와 함께 내 홈 바 재료로 만드는 IBA 공식 칵테일 레시피 및 지능형 대체 조주 가이드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
