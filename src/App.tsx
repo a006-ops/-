@@ -186,7 +186,7 @@ export default function App() {
             href="#top"
             className="font-serif text-xl font-semibold tracking-tight text-[#1C1917] whitespace-nowrap shrink-0"
           >
-            마실바
+            오늘 뭐 마심?
           </a>
 
           <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-[#57534E]">
@@ -373,7 +373,7 @@ export default function App() {
       <footer className="bg-[#FAF8F5] border-t border-[#E8E3DB] py-10">
         <div className="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#78716C]">
           <div>
-            <span className="font-serif font-semibold text-[#1C1917] mr-2">마실바</span>
+            <span className="font-serif font-semibold text-[#1C1917] mr-2">오늘 뭐 마심?</span>
             <span>IBA 공식 레시피 규격 기반 홈 바 조주 아카이브 · 적정 음주 문화를 지향합니다.</span>
           </div>
           <div className="flex items-center gap-5">

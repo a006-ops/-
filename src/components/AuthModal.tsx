@@ -77,7 +77,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
       >
         <div className="flex items-center justify-between pb-4 border-b border-[#E8E3DB]">
           <h2 className="text-lg font-semibold text-[#1C1917]">
-            {user ? '내 홈 바 계정' : mode === 'login' ? '마실바 로그인' : '홈 바 멤버십 가입'}
+            {user ? '내 홈 바 계정' : mode === 'login' ? '오늘 뭐 마심? 로그인' : '홈 바 멤버십 가입'}
           </h2>
           <button
             type="button"
